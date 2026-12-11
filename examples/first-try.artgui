@@ -1,0 +1,734 @@
+{
+    "format": "artgui",
+    "height": 2133,
+    "history": [
+        {
+            "capturePlacement": [
+                2.66625,
+                0,
+                0,
+                2.66625,
+                0.2500000000002274,
+                0
+            ],
+            "fixedStencils": [
+            ],
+            "hasPaint": true,
+            "height": 2133,
+            "id": "{beef1303-ba79-4479-9b08-48f49881c834}",
+            "kind": 3,
+            "layerOrder": [
+            ],
+            "paint": {
+                "blend": 0,
+                "colorStops": [
+                    {
+                        "color": "#ffe5a50a",
+                        "position": 0
+                    },
+                    {
+                        "color": "#ffc01c28",
+                        "position": 1
+                    }
+                ],
+                "end": {
+                    "x": 1.2393721973094125,
+                    "y": 0.6260986547085202
+                },
+                "gradient": 1,
+                "height": 800,
+                "id": "{b4fa447a-f9cf-41da-b474-b2bbd9b60109}",
+                "image": "",
+                "imageStencil": false,
+                "kind": 1,
+                "mask": "",
+                "name": "Gradient 1",
+                "opacity": 1,
+                "paintedStencils": [
+                ],
+                "passepartout": {
+                    "bottom": 0,
+                    "color": "#ffffffff",
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                },
+                "pattern": {
+                    "amplitude": 18,
+                    "angle": 0,
+                    "inverted": false,
+                    "kind": 0,
+                    "offsetX": 0,
+                    "offsetY": 0,
+                    "spacing": 24,
+                    "thickness": 9,
+                    "wavelength": 160
+                },
+                "postprocess": {
+                },
+                "rotation": 0,
+                "scale": 2.66625,
+                "start": {
+                    "x": 0.5328251121076233,
+                    "y": 0.6208520179372198
+                },
+                "visible": true,
+                "width": 1200,
+                "x": 1000,
+                "y": 666.5
+            },
+            "recovered": false,
+            "stencils": [
+            ],
+            "title": "Radial gradient — Gradient 1",
+            "useActiveStencils": true,
+            "width": 3200
+        },
+        {
+            "capturePlacement": [
+                2.66625,
+                0,
+                0,
+                2.66625,
+                0.2500000000002274,
+                0
+            ],
+            "fixedStencils": [
+            ],
+            "hasPaint": false,
+            "height": 2133,
+            "id": "{14bab4b4-42b5-49ab-b3ec-f90618c7fdad}",
+            "kind": 0,
+            "layerOrder": [
+            ],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{c86ec227-f247-4384-aaeb-ebd18a6423ff}",
+                    "name": "Stencil 1",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 5332,
+                        "offsetY": 322.61625,
+                        "thickness": 20,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Place stencil — Stencil 1",
+            "useActiveStencils": true,
+            "width": 3200
+        },
+        {
+            "capturePlacement": [
+                2.66625,
+                0,
+                0,
+                2.66625,
+                0.2500000000002274,
+                0
+            ],
+            "fixedStencils": [
+            ],
+            "hasPaint": true,
+            "height": 2133,
+            "id": "{639723d9-c92f-4623-8057-933d7b35cfd7}",
+            "kind": 3,
+            "layerOrder": [
+            ],
+            "paint": {
+                "blend": 0,
+                "colorStops": [
+                    {
+                        "color": "#ff00024f",
+                        "position": 0
+                    },
+                    {
+                        "color": "#ff303b7a",
+                        "position": 1
+                    }
+                ],
+                "end": {
+                    "x": 1,
+                    "y": 0.5
+                },
+                "gradient": 0,
+                "height": 800,
+                "id": "{3c39aa5a-b535-4916-9c56-d80da7f25307}",
+                "image": "",
+                "imageStencil": false,
+                "kind": 1,
+                "mask": "",
+                "name": "Gradient 2",
+                "opacity": 1,
+                "paintedStencils": [
+                    {
+                        "height": 2133,
+                        "name": "Stencil 1",
+                        "pattern": {
+                            "amplitude": 18,
+                            "angle": 0,
+                            "gap": 20,
+                            "inverted": false,
+                            "kind": 2,
+                            "offsetX": 5332,
+                            "offsetY": 322.61625,
+                            "thickness": 20,
+                            "wavelength": 160
+                        },
+                        "placement": {
+                            "dx": 0.2500000000002274,
+                            "dy": 0,
+                            "m11": 2.66625,
+                            "m12": 0,
+                            "m21": 0,
+                            "m22": 2.66625
+                        },
+                        "sourceId": "{c86ec227-f247-4384-aaeb-ebd18a6423ff}",
+                        "width": 3200
+                    }
+                ],
+                "passepartout": {
+                    "bottom": 0,
+                    "color": "#ffffffff",
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                },
+                "pattern": {
+                    "amplitude": 18,
+                    "angle": 0,
+                    "inverted": false,
+                    "kind": 0,
+                    "offsetX": 0,
+                    "offsetY": 0,
+                    "spacing": 24,
+                    "thickness": 9,
+                    "wavelength": 160
+                },
+                "postprocess": {
+                },
+                "rotation": 0,
+                "scale": 2.66625,
+                "start": {
+                    "x": 0,
+                    "y": 0.5
+                },
+                "visible": true,
+                "width": 1200,
+                "x": 1000,
+                "y": 666.5
+            },
+            "recovered": false,
+            "stencils": [
+            ],
+            "title": "Linear gradient — Gradient 2",
+            "useActiveStencils": true,
+            "width": 3200
+        },
+        {
+            "capturePlacement": [
+                2.66625,
+                0,
+                0,
+                2.66625,
+                0.2500000000002274,
+                0
+            ],
+            "fixedStencils": [
+            ],
+            "hasPaint": false,
+            "height": 2133,
+            "id": "{d6879388-9215-4d4a-a7e9-3aedceb59d58}",
+            "kind": 2,
+            "layerOrder": [
+            ],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{c86ec227-f247-4384-aaeb-ebd18a6423ff}",
+                    "name": "Stencil 1",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 5332,
+                        "offsetY": 322.61625,
+                        "thickness": 20,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Lift stencil — Stencil 1",
+            "useActiveStencils": true,
+            "width": 3200
+        },
+        {
+            "capturePlacement": [
+                2.66625,
+                0,
+                0,
+                2.66625,
+                0.2500000000002274,
+                0
+            ],
+            "fixedStencils": [
+            ],
+            "hasPaint": false,
+            "height": 2133,
+            "id": "{82a147be-0aff-4fe7-912a-90f436fc51b9}",
+            "kind": 0,
+            "layerOrder": [
+            ],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{30bcc81a-2a52-4899-9543-e5a641cdfa52}",
+                    "name": "Stencil 2",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "corners": [
+                            126.81049325286199,
+                            18.63472856571161,
+                            -43.660328397118974,
+                            208.91303902858215,
+                            53.33808901561406,
+                            -137.263365123556,
+                            67.10861004968115,
+                            -58.91345990308173
+                        ],
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 5332.5,
+                        "offsetY": 533.25,
+                        "thickness": 20,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Place stencil — Stencil 2",
+            "useActiveStencils": true,
+            "width": 3200
+        },
+        {
+            "capturePlacement": [
+                2.66625,
+                0,
+                0,
+                2.66625,
+                0.2500000000002274,
+                0
+            ],
+            "fixedStencils": [
+            ],
+            "hasPaint": true,
+            "height": 2133,
+            "id": "{76602148-4f2b-4daa-a268-571b7457c9a2}",
+            "kind": 3,
+            "layerOrder": [
+            ],
+            "paint": {
+                "blend": 0,
+                "colorStops": [
+                    {
+                        "color": "#ff000000",
+                        "position": 0
+                    },
+                    {
+                        "color": "#ff000000",
+                        "position": 1
+                    }
+                ],
+                "end": {
+                    "x": 1,
+                    "y": 0.5
+                },
+                "gradient": 2,
+                "height": 800,
+                "id": "{337678da-907e-465b-9cfc-255f525291a6}",
+                "image": "",
+                "imageStencil": false,
+                "kind": 1,
+                "mask": "",
+                "name": "Fill 3",
+                "opacity": 1,
+                "paintedStencils": [
+                    {
+                        "height": 2133,
+                        "name": "Stencil 2",
+                        "pattern": {
+                            "amplitude": 18,
+                            "angle": 0,
+                            "corners": [
+                                126.81049325286199,
+                                18.63472856571161,
+                                -43.660328397118974,
+                                208.91303902858215,
+                                53.33808901561406,
+                                -137.263365123556,
+                                67.10861004968115,
+                                -58.91345990308173
+                            ],
+                            "gap": 20,
+                            "inverted": false,
+                            "kind": 2,
+                            "offsetX": 5332.5,
+                            "offsetY": 533.25,
+                            "thickness": 20,
+                            "wavelength": 160
+                        },
+                        "placement": {
+                            "dx": 0.2500000000002274,
+                            "dy": 0,
+                            "m11": 2.66625,
+                            "m12": 0,
+                            "m21": 0,
+                            "m22": 2.66625
+                        },
+                        "sourceId": "{30bcc81a-2a52-4899-9543-e5a641cdfa52}",
+                        "width": 3200
+                    }
+                ],
+                "passepartout": {
+                    "bottom": 0,
+                    "color": "#ffffffff",
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                },
+                "pattern": {
+                    "amplitude": 18,
+                    "angle": 0,
+                    "inverted": false,
+                    "kind": 0,
+                    "offsetX": 0,
+                    "offsetY": 0,
+                    "spacing": 24,
+                    "thickness": 9,
+                    "wavelength": 160
+                },
+                "postprocess": {
+                },
+                "rotation": 0,
+                "scale": 2.66625,
+                "start": {
+                    "x": 0,
+                    "y": 0.5
+                },
+                "visible": true,
+                "width": 1200,
+                "x": 1000,
+                "y": 666.5
+            },
+            "recovered": false,
+            "stencils": [
+            ],
+            "title": "Color fill — Fill 3",
+            "useActiveStencils": true,
+            "width": 3200
+        },
+        {
+            "capturePlacement": [
+                2.66625,
+                0,
+                0,
+                2.66625,
+                0.2500000000002274,
+                0
+            ],
+            "fixedStencils": [
+            ],
+            "hasPaint": false,
+            "height": 2133,
+            "id": "{3d3088eb-5842-4a71-be83-b8bab8a5caa3}",
+            "kind": 2,
+            "layerOrder": [
+            ],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{30bcc81a-2a52-4899-9543-e5a641cdfa52}",
+                    "name": "Stencil 2",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "corners": [
+                            126.81049325286199,
+                            18.63472856571161,
+                            -43.660328397118974,
+                            208.91303902858215,
+                            53.33808901561406,
+                            -137.263365123556,
+                            67.10861004968115,
+                            -58.91345990308173
+                        ],
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 5332.5,
+                        "offsetY": 533.25,
+                        "thickness": 20,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Lift stencil — Stencil 2",
+            "useActiveStencils": true,
+            "width": 3200
+        }
+    ],
+    "historyRecovered": false,
+    "layers": [
+        {
+            "blend": 0,
+            "colorStops": [
+                {
+                    "color": "#ffe5a50a",
+                    "position": 0
+                },
+                {
+                    "color": "#ffc01c28",
+                    "position": 1
+                }
+            ],
+            "gradient": 1,
+            "gradientEnd": {
+                "x": 1.2393721973094125,
+                "y": 0.6260986547085202
+            },
+            "gradientStart": {
+                "x": 0.5328251121076233,
+                "y": 0.6208520179372198
+            },
+            "height": 800,
+            "id": "{b4fa447a-f9cf-41da-b474-b2bbd9b60109}",
+            "image": "",
+            "kind": 1,
+            "mask": "",
+            "name": "Gradient 1",
+            "opacity": 1,
+            "paintedStencils": [
+            ],
+            "passepartout": {
+                "bottom": 0,
+                "color": "#ffffffff",
+                "left": 0,
+                "right": 0,
+                "top": 0
+            },
+            "pattern": {
+                "amplitude": 18,
+                "angle": 0,
+                "inverted": false,
+                "kind": 0,
+                "offsetX": 0,
+                "offsetY": 0,
+                "spacing": 24,
+                "thickness": 9,
+                "wavelength": 160
+            },
+            "postprocess": {
+            },
+            "rotation": 0,
+            "scale": 2.66625,
+            "visible": true,
+            "width": 1200,
+            "x": 1000,
+            "y": 666.5
+        },
+        {
+            "blend": 0,
+            "colorStops": [
+                {
+                    "color": "#ff00024f",
+                    "position": 0
+                },
+                {
+                    "color": "#ff303b7a",
+                    "position": 1
+                }
+            ],
+            "gradient": 0,
+            "gradientEnd": {
+                "x": 1,
+                "y": 0.5
+            },
+            "gradientStart": {
+                "x": 0,
+                "y": 0.5
+            },
+            "height": 800,
+            "id": "{3c39aa5a-b535-4916-9c56-d80da7f25307}",
+            "image": "",
+            "kind": 1,
+            "mask": "",
+            "name": "Gradient 2",
+            "opacity": 1,
+            "paintedStencils": [
+                {
+                    "height": 2133,
+                    "name": "Stencil 1",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 5332,
+                        "offsetY": 322.61625,
+                        "thickness": 20,
+                        "wavelength": 160
+                    },
+                    "placement": {
+                        "dx": 0.2500000000002274,
+                        "dy": 0,
+                        "m11": 2.66625,
+                        "m12": 0,
+                        "m21": 0,
+                        "m22": 2.66625
+                    },
+                    "sourceId": "{c86ec227-f247-4384-aaeb-ebd18a6423ff}",
+                    "width": 3200
+                }
+            ],
+            "passepartout": {
+                "bottom": 0,
+                "color": "#ffffffff",
+                "left": 0,
+                "right": 0,
+                "top": 0
+            },
+            "pattern": {
+                "amplitude": 18,
+                "angle": 0,
+                "inverted": false,
+                "kind": 0,
+                "offsetX": 0,
+                "offsetY": 0,
+                "spacing": 24,
+                "thickness": 9,
+                "wavelength": 160
+            },
+            "postprocess": {
+            },
+            "rotation": 0,
+            "scale": 2.66625,
+            "visible": true,
+            "width": 1200,
+            "x": 1000,
+            "y": 666.5
+        },
+        {
+            "blend": 0,
+            "colorStops": [
+                {
+                    "color": "#ff000000",
+                    "position": 0
+                },
+                {
+                    "color": "#ff000000",
+                    "position": 1
+                }
+            ],
+            "gradient": 2,
+            "gradientEnd": {
+                "x": 1,
+                "y": 0.5
+            },
+            "gradientStart": {
+                "x": 0,
+                "y": 0.5
+            },
+            "height": 800,
+            "id": "{337678da-907e-465b-9cfc-255f525291a6}",
+            "image": "",
+            "kind": 1,
+            "mask": "",
+            "name": "Fill 3",
+            "opacity": 1,
+            "paintedStencils": [
+                {
+                    "height": 2133,
+                    "name": "Stencil 2",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "corners": [
+                            126.81049325286199,
+                            18.63472856571161,
+                            -43.660328397118974,
+                            208.91303902858215,
+                            53.33808901561406,
+                            -137.263365123556,
+                            67.10861004968115,
+                            -58.91345990308173
+                        ],
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 5332.5,
+                        "offsetY": 533.25,
+                        "thickness": 20,
+                        "wavelength": 160
+                    },
+                    "placement": {
+                        "dx": 0.2500000000002274,
+                        "dy": 0,
+                        "m11": 2.66625,
+                        "m12": 0,
+                        "m21": 0,
+                        "m22": 2.66625
+                    },
+                    "sourceId": "{30bcc81a-2a52-4899-9543-e5a641cdfa52}",
+                    "width": 3200
+                }
+            ],
+            "passepartout": {
+                "bottom": 0,
+                "color": "#ffffffff",
+                "left": 0,
+                "right": 0,
+                "top": 0
+            },
+            "pattern": {
+                "amplitude": 18,
+                "angle": 0,
+                "inverted": false,
+                "kind": 0,
+                "offsetX": 0,
+                "offsetY": 0,
+                "spacing": 24,
+                "thickness": 9,
+                "wavelength": 160
+            },
+            "postprocess": {
+            },
+            "rotation": 0,
+            "scale": 2.66625,
+            "visible": true,
+            "width": 1200,
+            "x": 1000,
+            "y": 666.5
+        }
+    ],
+    "masks": [
+    ],
+    "physicalWidthMm": 0,
+    "selectedId": "{337678da-907e-465b-9cfc-255f525291a6}",
+    "selectedMaskId": "{30bcc81a-2a52-4899-9543-e5a641cdfa52}",
+    "selectedStepId": "{3d3088eb-5842-4a71-be83-b8bab8a5caa3}",
+    "version": 10,
+    "width": 3200
+}

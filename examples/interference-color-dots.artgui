@@ -1,0 +1,904 @@
+{
+    "format": "artgui",
+    "height": 2000,
+    "history": [
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": true,
+            "height": 2000,
+            "id": "{dec3ccc9-b4dd-4a5e-8d06-55b3fb866247}",
+            "kind": 3,
+            "layerOrder": [],
+            "paint": {
+                "blend": 0,
+                "colorStops": [
+                    {
+                        "color": "#ff07070b",
+                        "position": 0
+                    },
+                    {
+                        "color": "#ff07070b",
+                        "position": 1
+                    }
+                ],
+                "end": {
+                    "x": 1,
+                    "y": 0.5
+                },
+                "gradient": 2,
+                "height": 2000,
+                "id": "{3de3336c-8b93-4707-a3db-6bd9c11ac358}",
+                "image": "",
+                "imageStencil": false,
+                "kind": 1,
+                "mask": "",
+                "name": "Black",
+                "opacity": 1,
+                "paintedStencils": [],
+                "passepartout": {
+                    "bottom": 0,
+                    "color": "#ffffffff",
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                },
+                "pattern": {
+                    "amplitude": 18,
+                    "angle": 0,
+                    "inverted": false,
+                    "kind": 0,
+                    "offsetX": 0,
+                    "offsetY": 0,
+                    "spacing": 24,
+                    "thickness": 9,
+                    "wavelength": 160
+                },
+                "postprocess": {},
+                "rotation": 0,
+                "scale": 1,
+                "start": {
+                    "x": 0,
+                    "y": 0.5
+                },
+                "visible": true,
+                "width": 2000,
+                "x": 0,
+                "y": 0
+            },
+            "recovered": false,
+            "stencils": [],
+            "title": "Color fill \u2014 Black",
+            "useActiveStencils": true,
+            "width": 2000
+        },
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": false,
+            "height": 2000,
+            "id": "{1c95c10e-9d93-443d-9106-eb7a6f93a810}",
+            "kind": 0,
+            "layerOrder": [],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{f6b90e81-78eb-4672-8d5d-e7167325a6a2}",
+                    "name": "Rings left",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 19,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": -260,
+                        "offsetY": -120,
+                        "thickness": 11,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Place stencil \u2014 Rings left",
+            "useActiveStencils": true,
+            "width": 2000
+        },
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": true,
+            "height": 2000,
+            "id": "{10928ce9-f297-44bb-9efb-2f0376592c1e}",
+            "kind": 3,
+            "layerOrder": [],
+            "paint": {
+                "blend": 0,
+                "colorStops": [
+                    {
+                        "color": "#fffff1c1",
+                        "position": 0
+                    },
+                    {
+                        "color": "#ffff9f1c",
+                        "position": 0.35
+                    },
+                    {
+                        "color": "#ffd7263d",
+                        "position": 0.75
+                    },
+                    {
+                        "color": "#ff3b0a2a",
+                        "position": 1
+                    }
+                ],
+                "end": {
+                    "x": 0.37,
+                    "y": 1.15
+                },
+                "gradient": 1,
+                "height": 2000,
+                "id": "{c347b4b7-948d-48e9-ab71-039992bcbba6}",
+                "image": "",
+                "imageStencil": false,
+                "kind": 1,
+                "mask": "",
+                "name": "Warm glow",
+                "opacity": 1,
+                "paintedStencils": [
+                    {
+                        "height": 2000,
+                        "name": "Rings left",
+                        "pattern": {
+                            "amplitude": 18,
+                            "angle": 0,
+                            "gap": 19,
+                            "inverted": false,
+                            "kind": 2,
+                            "offsetX": -260,
+                            "offsetY": -120,
+                            "thickness": 11,
+                            "wavelength": 160
+                        },
+                        "placement": {
+                            "dx": 0,
+                            "dy": 0,
+                            "m11": 1,
+                            "m12": 0,
+                            "m21": 0,
+                            "m22": 1
+                        },
+                        "sourceId": "{f6b90e81-78eb-4672-8d5d-e7167325a6a2}",
+                        "width": 2000
+                    }
+                ],
+                "passepartout": {
+                    "bottom": 0,
+                    "color": "#ffffffff",
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                },
+                "pattern": {
+                    "amplitude": 18,
+                    "angle": 0,
+                    "inverted": false,
+                    "kind": 0,
+                    "offsetX": 0,
+                    "offsetY": 0,
+                    "spacing": 24,
+                    "thickness": 9,
+                    "wavelength": 160
+                },
+                "postprocess": {},
+                "rotation": 0,
+                "scale": 1,
+                "start": {
+                    "x": 0.37,
+                    "y": 0.44
+                },
+                "visible": true,
+                "width": 2000,
+                "x": 0,
+                "y": 0
+            },
+            "recovered": false,
+            "stencils": [],
+            "title": "Radial gradient \u2014 Warm glow",
+            "useActiveStencils": true,
+            "width": 2000
+        },
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": false,
+            "height": 2000,
+            "id": "{2dfe6885-d638-4e28-ad42-5da77f17be25}",
+            "kind": 2,
+            "layerOrder": [],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{f6b90e81-78eb-4672-8d5d-e7167325a6a2}",
+                    "name": "Rings left",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 19,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": -260,
+                        "offsetY": -120,
+                        "thickness": 11,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Lift stencil \u2014 Rings left",
+            "useActiveStencils": true,
+            "width": 2000
+        },
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": false,
+            "height": 2000,
+            "id": "{ba65a05a-8775-468e-9c9f-395d551bae75}",
+            "kind": 0,
+            "layerOrder": [],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{6c8b1ddf-36d9-47a0-b95a-2180e14bc59b}",
+                    "name": "Rings right",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 240,
+                        "offsetY": 150,
+                        "thickness": 11,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Place stencil \u2014 Rings right",
+            "useActiveStencils": true,
+            "width": 2000
+        },
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": true,
+            "height": 2000,
+            "id": "{8dd4463c-a38a-421e-8bab-acfe42068ef0}",
+            "kind": 3,
+            "layerOrder": [],
+            "paint": {
+                "blend": 2,
+                "colorStops": [
+                    {
+                        "color": "#ffe0fbfc",
+                        "position": 0
+                    },
+                    {
+                        "color": "#ff3dccc7",
+                        "position": 0.4
+                    },
+                    {
+                        "color": "#ff1f4e9c",
+                        "position": 0.8
+                    },
+                    {
+                        "color": "#ff0a1033",
+                        "position": 1
+                    }
+                ],
+                "end": {
+                    "x": 0.62,
+                    "y": 1.3
+                },
+                "gradient": 1,
+                "height": 2000,
+                "id": "{09ac32c4-c488-4f49-a100-05c2bf5f6cd1}",
+                "image": "",
+                "imageStencil": false,
+                "kind": 1,
+                "mask": "",
+                "name": "Cool glow",
+                "opacity": 0.9,
+                "paintedStencils": [
+                    {
+                        "height": 2000,
+                        "name": "Rings right",
+                        "pattern": {
+                            "amplitude": 18,
+                            "angle": 0,
+                            "gap": 20,
+                            "inverted": false,
+                            "kind": 2,
+                            "offsetX": 240,
+                            "offsetY": 150,
+                            "thickness": 11,
+                            "wavelength": 160
+                        },
+                        "placement": {
+                            "dx": 0,
+                            "dy": 0,
+                            "m11": 1,
+                            "m12": 0,
+                            "m21": 0,
+                            "m22": 1
+                        },
+                        "sourceId": "{6c8b1ddf-36d9-47a0-b95a-2180e14bc59b}",
+                        "width": 2000
+                    }
+                ],
+                "passepartout": {
+                    "bottom": 0,
+                    "color": "#ffffffff",
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                },
+                "pattern": {
+                    "amplitude": 18,
+                    "angle": 0,
+                    "inverted": false,
+                    "kind": 0,
+                    "offsetX": 0,
+                    "offsetY": 0,
+                    "spacing": 24,
+                    "thickness": 9,
+                    "wavelength": 160
+                },
+                "postprocess": {},
+                "rotation": 0,
+                "scale": 1,
+                "start": {
+                    "x": 0.62,
+                    "y": 0.575
+                },
+                "visible": true,
+                "width": 2000,
+                "x": 0,
+                "y": 0
+            },
+            "recovered": false,
+            "stencils": [],
+            "title": "Radial gradient \u2014 Cool glow",
+            "useActiveStencils": true,
+            "width": 2000
+        },
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": false,
+            "height": 2000,
+            "id": "{4e894550-b527-431a-8d02-746cbda168ea}",
+            "kind": 2,
+            "layerOrder": [],
+            "recovered": false,
+            "stencils": [
+                {
+                    "enabled": true,
+                    "id": "{6c8b1ddf-36d9-47a0-b95a-2180e14bc59b}",
+                    "name": "Rings right",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 240,
+                        "offsetY": 150,
+                        "thickness": 11,
+                        "wavelength": 160
+                    }
+                }
+            ],
+            "title": "Lift stencil \u2014 Rings right",
+            "useActiveStencils": true,
+            "width": 2000
+        },
+        {
+            "capturePlacement": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "fixedStencils": [],
+            "hasPaint": true,
+            "height": 2000,
+            "id": "{74db1f92-f7a4-4ea0-820f-056afacc8c9c}",
+            "kind": 3,
+            "layerOrder": [],
+            "paint": {
+                "blend": 0,
+                "colorStops": [
+                    {
+                        "color": "#ffff746c",
+                        "position": 0
+                    },
+                    {
+                        "color": "#ff6756dd",
+                        "position": 1
+                    }
+                ],
+                "end": {
+                    "x": 1,
+                    "y": 0.5
+                },
+                "gradient": 0,
+                "height": 2000,
+                "id": "{e2402825-482d-4499-8a2a-863756ee7224}",
+                "image": "",
+                "imageStencil": false,
+                "kind": 3,
+                "mask": "",
+                "name": "Color dots 4",
+                "opacity": 1,
+                "paintedStencils": [],
+                "passepartout": {
+                    "bottom": 0,
+                    "color": "#ffffffff",
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                },
+                "pattern": {
+                    "amplitude": 18,
+                    "angle": 0,
+                    "inverted": false,
+                    "kind": 0,
+                    "offsetX": 0,
+                    "offsetY": 0,
+                    "spacing": 24,
+                    "thickness": 9,
+                    "wavelength": 160
+                },
+                "postprocess": {
+                    "algorithm": 0,
+                    "cellSize": 4,
+                    "channels": [
+                        {
+                            "color": "#ff0000",
+                            "x": -0.7,
+                            "y": 0
+                        },
+                        {
+                            "color": "#00ff00",
+                            "x": 0,
+                            "y": 0
+                        },
+                        {
+                            "color": "#0000ff",
+                            "x": 0.7,
+                            "y": 0.4
+                        },
+                        {
+                            "color": "#000000",
+                            "x": 0,
+                            "y": 0
+                        }
+                    ],
+                    "dark": "#000000",
+                    "dotSize": 110,
+                    "inkBlend": 0,
+                    "kind": 1,
+                    "levels": 2,
+                    "light": "#ffffff",
+                    "monochrome": false,
+                    "paper": "#000000",
+                    "separation": 0,
+                    "shape": 0,
+                    "tone": 0
+                },
+                "rotation": 0,
+                "scale": 1,
+                "start": {
+                    "x": 0,
+                    "y": 0.5
+                },
+                "visible": true,
+                "width": 2000,
+                "x": 0,
+                "y": 0
+            },
+            "recovered": false,
+            "stencils": [],
+            "title": "Color dots \u2014 Color dots 4",
+            "useActiveStencils": false,
+            "width": 2000
+        }
+    ],
+    "historyRecovered": false,
+    "layers": [
+        {
+            "blend": 0,
+            "colorStops": [
+                {
+                    "color": "#ff07070b",
+                    "position": 0
+                },
+                {
+                    "color": "#ff07070b",
+                    "position": 1
+                }
+            ],
+            "gradient": 2,
+            "gradientEnd": {
+                "x": 1,
+                "y": 0.5
+            },
+            "gradientStart": {
+                "x": 0,
+                "y": 0.5
+            },
+            "height": 2000,
+            "id": "{3de3336c-8b93-4707-a3db-6bd9c11ac358}",
+            "image": "",
+            "kind": 1,
+            "mask": "",
+            "name": "Black",
+            "opacity": 1,
+            "paintedStencils": [],
+            "passepartout": {
+                "bottom": 0,
+                "color": "#ffffffff",
+                "left": 0,
+                "right": 0,
+                "top": 0
+            },
+            "pattern": {
+                "amplitude": 18,
+                "angle": 0,
+                "inverted": false,
+                "kind": 0,
+                "offsetX": 0,
+                "offsetY": 0,
+                "spacing": 24,
+                "thickness": 9,
+                "wavelength": 160
+            },
+            "postprocess": {},
+            "rotation": 0,
+            "scale": 1,
+            "visible": true,
+            "width": 2000,
+            "x": 0,
+            "y": 0
+        },
+        {
+            "blend": 0,
+            "colorStops": [
+                {
+                    "color": "#fffff1c1",
+                    "position": 0
+                },
+                {
+                    "color": "#ffff9f1c",
+                    "position": 0.35
+                },
+                {
+                    "color": "#ffd7263d",
+                    "position": 0.75
+                },
+                {
+                    "color": "#ff3b0a2a",
+                    "position": 1
+                }
+            ],
+            "gradient": 1,
+            "gradientEnd": {
+                "x": 0.37,
+                "y": 1.15
+            },
+            "gradientStart": {
+                "x": 0.37,
+                "y": 0.44
+            },
+            "height": 2000,
+            "id": "{c347b4b7-948d-48e9-ab71-039992bcbba6}",
+            "image": "",
+            "kind": 1,
+            "mask": "",
+            "name": "Warm glow",
+            "opacity": 1,
+            "paintedStencils": [
+                {
+                    "height": 2000,
+                    "name": "Rings left",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 19,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": -260,
+                        "offsetY": -120,
+                        "thickness": 11,
+                        "wavelength": 160
+                    },
+                    "placement": {
+                        "dx": 0,
+                        "dy": 0,
+                        "m11": 1,
+                        "m12": 0,
+                        "m21": 0,
+                        "m22": 1
+                    },
+                    "sourceId": "{f6b90e81-78eb-4672-8d5d-e7167325a6a2}",
+                    "width": 2000
+                }
+            ],
+            "passepartout": {
+                "bottom": 0,
+                "color": "#ffffffff",
+                "left": 0,
+                "right": 0,
+                "top": 0
+            },
+            "pattern": {
+                "amplitude": 18,
+                "angle": 0,
+                "inverted": false,
+                "kind": 0,
+                "offsetX": 0,
+                "offsetY": 0,
+                "spacing": 24,
+                "thickness": 9,
+                "wavelength": 160
+            },
+            "postprocess": {},
+            "rotation": 0,
+            "scale": 1,
+            "visible": true,
+            "width": 2000,
+            "x": 0,
+            "y": 0
+        },
+        {
+            "blend": 2,
+            "colorStops": [
+                {
+                    "color": "#ffe0fbfc",
+                    "position": 0
+                },
+                {
+                    "color": "#ff3dccc7",
+                    "position": 0.4
+                },
+                {
+                    "color": "#ff1f4e9c",
+                    "position": 0.8
+                },
+                {
+                    "color": "#ff0a1033",
+                    "position": 1
+                }
+            ],
+            "gradient": 1,
+            "gradientEnd": {
+                "x": 0.62,
+                "y": 1.3
+            },
+            "gradientStart": {
+                "x": 0.62,
+                "y": 0.575
+            },
+            "height": 2000,
+            "id": "{09ac32c4-c488-4f49-a100-05c2bf5f6cd1}",
+            "image": "",
+            "kind": 1,
+            "mask": "",
+            "name": "Cool glow",
+            "opacity": 0.9,
+            "paintedStencils": [
+                {
+                    "height": 2000,
+                    "name": "Rings right",
+                    "pattern": {
+                        "amplitude": 18,
+                        "angle": 0,
+                        "gap": 20,
+                        "inverted": false,
+                        "kind": 2,
+                        "offsetX": 240,
+                        "offsetY": 150,
+                        "thickness": 11,
+                        "wavelength": 160
+                    },
+                    "placement": {
+                        "dx": 0,
+                        "dy": 0,
+                        "m11": 1,
+                        "m12": 0,
+                        "m21": 0,
+                        "m22": 1
+                    },
+                    "sourceId": "{6c8b1ddf-36d9-47a0-b95a-2180e14bc59b}",
+                    "width": 2000
+                }
+            ],
+            "passepartout": {
+                "bottom": 0,
+                "color": "#ffffffff",
+                "left": 0,
+                "right": 0,
+                "top": 0
+            },
+            "pattern": {
+                "amplitude": 18,
+                "angle": 0,
+                "inverted": false,
+                "kind": 0,
+                "offsetX": 0,
+                "offsetY": 0,
+                "spacing": 24,
+                "thickness": 9,
+                "wavelength": 160
+            },
+            "postprocess": {},
+            "rotation": 0,
+            "scale": 1,
+            "visible": true,
+            "width": 2000,
+            "x": 0,
+            "y": 0
+        },
+        {
+            "blend": 0,
+            "colorStops": [
+                {
+                    "color": "#ffff746c",
+                    "position": 0
+                },
+                {
+                    "color": "#ff6756dd",
+                    "position": 1
+                }
+            ],
+            "gradient": 0,
+            "gradientEnd": {
+                "x": 1,
+                "y": 0.5
+            },
+            "gradientStart": {
+                "x": 0,
+                "y": 0.5
+            },
+            "height": 2000,
+            "id": "{e2402825-482d-4499-8a2a-863756ee7224}",
+            "image": "",
+            "kind": 3,
+            "mask": "",
+            "name": "Color dots 4",
+            "opacity": 1,
+            "paintedStencils": [],
+            "passepartout": {
+                "bottom": 0,
+                "color": "#ffffffff",
+                "left": 0,
+                "right": 0,
+                "top": 0
+            },
+            "pattern": {
+                "amplitude": 18,
+                "angle": 0,
+                "inverted": false,
+                "kind": 0,
+                "offsetX": 0,
+                "offsetY": 0,
+                "spacing": 24,
+                "thickness": 9,
+                "wavelength": 160
+            },
+            "postprocess": {
+                "algorithm": 0,
+                "cellSize": 4,
+                "channels": [
+                    {
+                        "color": "#ff0000",
+                        "x": -0.7,
+                        "y": 0
+                    },
+                    {
+                        "color": "#00ff00",
+                        "x": 0,
+                        "y": 0
+                    },
+                    {
+                        "color": "#0000ff",
+                        "x": 0.7,
+                        "y": 0.4
+                    },
+                    {
+                        "color": "#000000",
+                        "x": 0,
+                        "y": 0
+                    }
+                ],
+                "dark": "#000000",
+                "dotSize": 110,
+                "inkBlend": 0,
+                "kind": 1,
+                "levels": 2,
+                "light": "#ffffff",
+                "monochrome": false,
+                "paper": "#000000",
+                "separation": 0,
+                "shape": 0,
+                "tone": 0
+            },
+            "rotation": 0,
+            "scale": 1,
+            "visible": true,
+            "width": 2000,
+            "x": 0,
+            "y": 0
+        }
+    ],
+    "masks": [],
+    "physicalWidthMm": 0,
+    "selectedId": "{e2402825-482d-4499-8a2a-863756ee7224}",
+    "selectedMaskId": "{00000000-0000-0000-0000-000000000000}",
+    "selectedStepId": "{74db1f92-f7a4-4ea0-820f-056afacc8c9c}",
+    "version": 10,
+    "width": 2000
+}
